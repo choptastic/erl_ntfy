@@ -1,0 +1,16 @@
+{application, erl_ntfy, [
+    {description, "Erlang Interface for ntfy.sh"},
+    {vsn, "0.1.0"},
+    {registered, []},
+    {mod, {erl_ntfy_app, []}},
+    {applications, [
+        kernel,
+        stdlib,
+        inets,
+        ssl
+    ]},
+    {env, []},
+    {modules, []},
+    {licenses, ["Apache-2.0"]},
+    {links, []}
+ ]}.
