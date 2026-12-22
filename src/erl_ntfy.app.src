@@ -1,6 +1,6 @@
 {application, erl_ntfy, [
     {description, "Erlang Interface for ntfy.sh"},
-    {vsn, "0.1.0"},
+    {vsn, git},
     {registered, []},
     {mod, {erl_ntfy_app, []}},
     {applications, [
@@ -12,5 +12,8 @@
     {env, []},
     {modules, []},
     {licenses, ["Apache-2.0"]},
-    {links, []}
+    {links, [
+        {"Codeberg", "https://codeberg.org/choptastic/erl_ntfy"},
+        {"Github", "https://github.com/choptastic/erl_ntfy"}
+    ]}
  ]}.

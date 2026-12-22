@@ -23,7 +23,7 @@ dialyzer: compile
 	DIALYZER=1 $(REBAR) dialyzer
 
 run: compile
-	$(REBAR) shell --config ntfy.config --eval "ntfy:start()."
+	$(REBAR) shell
 
 push_tags:
 	git push --tag
@@ -31,6 +31,6 @@ push_tags:
 pull_tags:
 	git pull --tag
 
-publish: rebar3 pull_tags
+publish: compile rebar3
 	$(REBAR) hex publish
 
